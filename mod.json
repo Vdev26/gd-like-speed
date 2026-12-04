@@ -1,0 +1,25 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "spidey.like-speed",
+	"name": "Like Speed",
+	"version": "v1.0.0",
+	"developer": "serious.spidey",
+	"description": "Lets your TikTok LIVE likes speed up the game, controlled by Streamer.bot.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"description": "Let Streamer.bot control the game speed.",
+			"default": true
+		},
+		"speed-music": {
+			"type": "bool",
+			"name": "Speed up music too",
+			"description": "Keeps the music in sync with the faster gameplay.",
+			"default": true
+		}
+	}
+}
